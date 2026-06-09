@@ -580,8 +580,4 @@ This project is licensed under the **MIT License** — feel free to use it in yo
 
 ---
 
-<p align="center">
-  <b>Built with ❤️ for students, researchers, and lifelong learners</b>
-  <br/>
-  <i>Transform your study materials into interactive learning experiences!</i>
-</p>
+
